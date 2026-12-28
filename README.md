@@ -29,6 +29,6 @@ This curated dataset compilation is shared under the **Creative Commons Attribut
 
 ### How to Cite
 > VR International LLP / SylvaMRV. (2026). *ISFR Wood Specific Gravity (WSG) Reference Dataset (v1.0.0)*. GitHub. https://github.com/vr-international/isfr-wsg-dataset
-
+DOI: 10.5281/zenodo.25726095
 ### Upstream Source Attribution
 * **Forest Survey of India (FSI):** India State of Forest Report (ISFR).
